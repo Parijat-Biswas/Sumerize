@@ -1,0 +1,19 @@
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.12
+
+# Transcript & Stream Extraction
+youtube-transcript-api>=1.0.0
+yt-dlp>=2024.10.0
+
+# Fallback Audio Transcription (Groq Whisper)
+groq>=0.11.0
+
+# Lightweight CPU OCR (do NOT install torch or opencv-python)
+rapidocr-onnxruntime>=1.2.3
+
+# Summarization LLM (Gemini 3.8 Flash)
+google-genai>=1.0.0
